@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Zephyr / nRF Connect SDK (west build -d build …)
+build/
+build-*/
+build_*/
+.west/
+twister-out*/
+
+# Python helpers (client.py, make_base.py, make-base-3mf.py)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local env
+.env
+.env.*
+!.env.example
+!.env.template

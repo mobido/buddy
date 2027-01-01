@@ -1,0 +1,145 @@
+Buddy includes material from BasedHardware/omi and other third-party
+components. Keep these notices with copies of the corresponding files.
+
+Original Buddy files are under the MIT License, Copyright (c) 2026 Mike
+Prince. See LICENSE.
+
+Omi / Friend firmware source and triangle case
+----------------------------------------------
+
+The firmware source snapshots under firmware/seeed/ and the Omi triangle
+case in cases/original-friend-case/ come from
+https://github.com/BasedHardware/omi and are under the MIT License:
+
+  Copyright (c) 2024 Based Hardware Contributors
+
+The full MIT text is in LICENSE, cases/LICENSE, cases/original-friend-case/LICENSE,
+cases/angel-top-hook/LICENSE, the firmware tree LICENSE files, and
+firmware/seeed/releases/LICENSE.
+
+Omi and Friend are trademarks of Based Hardware. This repository is not an
+official Omi product.
+
+Application UF2 binaries
+------------------------
+
+The application images in firmware/seeed/releases/ are compiled firmware,
+not just the Omi MIT sources. A local Friend 1.0.4 build with nRF Connect
+SDK 2.7.0 links:
+
+  - Omi / Friend application code (MIT, Based Hardware Contributors)
+  - Buddy patches in buddy-1.0.4-patched.uf2 (MIT, Mike Prince)
+  - Opus 1.2.1 (BSD-3-Clause)
+  - battery library (Apache License 2.0)
+  - Zephyr (Apache License 2.0)
+  - nrfx (BSD-3-Clause, Nordic Semiconductor ASA)
+  - nRF Connect SDK nRF modules, SoftDevice Controller, MPSL, and
+    Oberon / cc310 platform libraries (Nordic 5-Clause)
+  - picolibc / newlib (see COPYING.NEWLIB)
+
+Nordic 5-Clause requires the copyright notice in the documentation that
+ships with a binary redistribution, except when the binary is embedded in
+a Nordic integrated circuit product or a software update for such a
+product. The kept UF2 files are binary redistributions, so those notices
+are in firmware/seeed/releases/licenses/ and are summarized here.
+
+Opus 1.2.1
+----------
+
+Both firmware trees vendor Opus 1.2.1 in src/lib/opus-1.2.1/. The source
+COPYING file is in each of those directories. Application UF2 files are
+binary redistributions of that library, so the same notice is reproduced
+here:
+
+  Copyright 2001-2011 Xiph.Org, Skype Limited, Octasic,
+                      Jean-Marc Valin, Timothy B. Terriberry,
+                      CSIRO, Gregory Maxwell, Mark Borgerding,
+                      Erik de Castro Lopo
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+
+  - Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+
+  - Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+
+  - Neither the name of Internet Society, IETF or IETF Trust, nor the
+  names of specific contributors, may be used to endorse or promote
+  products derived from this software without specific prior written
+  permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+  OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+  EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+  PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+  PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+  LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+  NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+  Opus is subject to the royalty-free patent licenses which are
+  specified at:
+
+  Xiph.Org Foundation:
+  https://datatracker.ietf.org/ipr/1524/
+
+  Microsoft Corporation:
+  https://datatracker.ietf.org/ipr/1914/
+
+  Broadcom Corporation:
+  https://datatracker.ietf.org/ipr/1526/
+
+Battery library
+---------------
+
+Both firmware trees include src/lib/battery/, copyright 2024 Marcus
+Alexander Tjomsaas, under the Apache License, Version 2.0. The license
+text is in each battery directory as LICENSE and in
+firmware/seeed/releases/licenses/Apache-2.0.txt.
+
+Zephyr
+------
+
+The application UF2s include Zephyr, which is under the Apache License,
+Version 2.0. The license text is in
+firmware/seeed/releases/licenses/Apache-2.0.txt.
+
+nrfx
+----
+
+The application UF2s include nrfx, Copyright (c) 2015-2024 Nordic
+Semiconductor ASA, under the BSD-3-Clause license. The notice is in
+firmware/seeed/releases/licenses/nrfx-BSD-3-Clause.txt.
+
+Nordic 5-Clause libraries
+-------------------------
+
+The application UF2s include nRF Connect SDK components under the Nordic
+5-Clause license, including SoftDevice Controller, MPSL, Oberon crypto,
+and cc310 platform libraries. Copyright Nordic Semiconductor ASA. The
+license text is in
+firmware/seeed/releases/licenses/Nordic-5-Clause.txt.
+
+picolibc / newlib
+-----------------
+
+The application UF2s link picolibc from the Zephyr toolchain. The newlib
+notices are in firmware/seeed/releases/licenses/COPYING.NEWLIB.
+
+Adafruit nRF52 bootloader
+-------------------------
+
+firmware/seeed/releases/bootloader0.9.0.uf2 is the Adafruit nRF52 UF2
+bootloader 0.9.0, also published by BasedHardware/omi. It is under the
+MIT License:
+
+  Copyright (c) 2016 Adafruit Industries
+
+The full MIT text is in firmware/seeed/releases/LICENSE.Adafruit.

@@ -1,0 +1,17 @@
+Upstream: https://github.com/BasedHardware/omi
+Tag: Omi_DK2_v2.0.10
+Commit: b6ed65399e975915544120f1c7d485cebf781971
+Path: omi/firmware/devkit
+Release: https://github.com/BasedHardware/omi/releases/tag/Omi_DK2_v2.0.10
+Binary: ../releases/Omi_DK2_v2.0.10.uf2
+Preset: build_xiao_ble_sense_devkitv2-adafruit
+  prj_xiao_ble_sense_devkitv2-adafruit.conf
+  overlay/xiao_ble_sense_devkitv2-adafruit.overlay
+
+This is the application source that release built. Nordic Connect SDK is not included in this snapshot.
+The same tag also changed omi/firmware/omi/src/lib/dk2/transport.c in the consumer
+firmware tree. That file is not part of this UF2 and is not in this snapshot.
+Source license: MIT (LICENSE), Copyright (c) 2024 Based Hardware Contributors.
+Bundled Opus 1.2.1 is BSD-3-Clause; see src/lib/opus-1.2.1/COPYING.
+Bundled battery library is Apache License 2.0, Copyright 2024 Marcus Alexander Tjomsaas; see src/lib/battery/LICENSE.
+The kept UF2 binary also contains Zephyr, nrfx, Nordic 5-Clause libraries, and picolibc; see ../releases/README.md.

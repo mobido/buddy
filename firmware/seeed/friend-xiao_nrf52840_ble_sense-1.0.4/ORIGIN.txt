@@ -1,0 +1,14 @@
+Upstream: https://github.com/BasedHardware/omi
+Tag: v1.0.4-firmware
+Commit: 58407fb0c4b07d81e6b0b45ee345f02053a40606
+Path: firmware/firmware_v1.0
+Release: https://github.com/BasedHardware/omi/releases/tag/v1.0.4-firmware
+Binary: ../releases/friend-xiao_nrf52840_ble_sense-1.0.4.uf2
+Patched binary: ../releases/buddy-1.0.4-patched.uf2
+
+This is the application source that release built. Nordic Connect SDK is not included in this snapshot.
+Source license: MIT (LICENSE), Copyright (c) 2024 Based Hardware Contributors.
+Local Buddy patches, including the patched UF2, are MIT, Copyright (c) 2026 Mike Prince.
+Bundled Opus 1.2.1 is BSD-3-Clause; see src/lib/opus-1.2.1/COPYING.
+Bundled battery library is Apache License 2.0, Copyright 2024 Marcus Alexander Tjomsaas; see src/lib/battery/LICENSE.
+The kept UF2 binaries also contain Zephyr, nrfx, Nordic 5-Clause libraries, and picolibc; see ../releases/README.md.
